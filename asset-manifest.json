@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/anand-portfolio/static/css/main.1f0e6e12.css",
+    "main.js": "/anand-portfolio/static/js/main.23d58f1c.js",
+    "static/js/453.03df702d.chunk.js": "/anand-portfolio/static/js/453.03df702d.chunk.js",
+    "index.html": "/anand-portfolio/index.html",
+    "main.1f0e6e12.css.map": "/anand-portfolio/static/css/main.1f0e6e12.css.map",
+    "main.23d58f1c.js.map": "/anand-portfolio/static/js/main.23d58f1c.js.map",
+    "453.03df702d.chunk.js.map": "/anand-portfolio/static/js/453.03df702d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.1f0e6e12.css",
+    "static/js/main.23d58f1c.js"
+  ]
+}
